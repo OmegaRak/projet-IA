@@ -64,3 +64,4 @@ probabilités que le pipeline du notebook sur de vraies lignes du dataset.
 docker build -t api-retards .
 docker run -p 8000:8000 api-retards
 ```
+Rosina (@Rosina-Elle)
